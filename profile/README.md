@@ -8,4 +8,4 @@ Website: [rootprivacy.com](https://rootprivacy.com)
 
 For building your own "DIY" ROOT security camera, please refer to [this guide](https://rootprivacy.com/blog/building-your-own-security-camera).
 
-![ROOT Observer](root-observer-prototype.jpg)
+![ROOT Observer](https://github.com/rootprivacy/.github/blob/main/profile/root-observer-prototype.jpg)
